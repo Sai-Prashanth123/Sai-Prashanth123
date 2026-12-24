@@ -1,33 +1,79 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:21262d&height=180&section=header&text=Sai%20Prashanth&fontSize=56&fontColor=58a6ff&animation=fadeIn&fontAlignY=40&desc=Software%20Engineer%20%7C%20AI%20Systems%20%7C%20Backend%20Infrastructure&descAlignY=62&descSize=16&descColor=8b949e" />
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="Sai Prashanth. AI Engineer. Agents, RAG and the backends that run them.">
+</picture>
 
 <br/>
 
-<div align="center">
+I'm an AI engineer at **Thought Pilot** in Hyderabad, India. I build agents that do real work for B2B teams: finding buyers, drafting content and checking their own facts, with a person approving what goes out. I'm also finishing a B.Tech in AI/ML at Parul University (2023–2027, CGPA 8.25).
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sai-prashanth123)
-[![GitHub](https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sai-Prashanth123)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saip00519@gmail.com)
+**Open to** full-time SDE roles, AI and backend freelance work, and open source.
 
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://linkedin.com/in/sai-prashanth123) [![Email](https://img.shields.io/badge/Email_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saip00519@gmail.com)
 
----
+## Results
 
-## `$ whoami`
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>68% → 84%</h3>
+retrieval precision, with recall up from 72% to 88%, using hybrid search and re-ranking<br/><br/>
+<sub>Cluco Inc. internship</sub>
+</td>
+<td width="50%" valign="top">
+<h3>91.6%</h3>
+accuracy at sorting X accounts into the right niche (cross-validated)<br/><br/>
+<sub><a href="https://github.com/Sai-Prashanth123/Audience-Seeding">Audience Seeding</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>2.3–3.2×</h3>
+better than random at finding the people who really engage with a client<br/><br/>
+<sub><a href="https://github.com/Sai-Prashanth123/Audience-Seeding">Audience Seeding</a></sub>
+</td>
+<td width="50%" valign="top">
+<h3>38% → 0%</h3>
+failed requests at 250 requests/s after tuning a Rust gateway; median 1.34 s → 65 ms (laptop load test)<br/><br/>
+<sub><a href="https://anvayafrontend-weld.vercel.app">Anvaya</a>, private repo</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>100% / 100%</h3>
+precision and recall on 12 held-out synthetic medical faxes, at $0.0008 per fax<br/><br/>
+<sub><a href="https://github.com/Sai-Prashanth123/referral-fax-extractor">Referral Fax Extractor</a></sub>
+</td>
+<td width="50%" valign="top">
+<h3>0.83 → 0.716</h3>
+error score against the starter baseline for predicting pedestrian crossings (lower is better)<br/><br/>
+<sub><a href="https://github.com/Sai-Prashanth123/crossing-challenge-submission">Crossing Challenge</a></sub>
+</td>
+</tr>
+</table>
 
-```python
-class SaiPrashanth:
-    location   = "Hyderabad, India 🇮🇳"
-    education  = "B.Tech AI/ML — Parul University (2023–2027) · CGPA 8.25"
-    focus      = ["AI Agents & RAG", "Full-Stack SaaS", "Cloud & DevOps"]
-    building   = "AI agents, RAG systems and full-stack products that ship"
-    open_to    = ["Full-time SDE roles", "AI/Backend freelance", "Open source"]
-```
+## Contributions
 
----
+- **1,000+ GitHub contributions in 2026**, up from 189 in 2025, across 30+ repositories.
+- **[OpenSERP](https://github.com/karust/openserp)** (1.7k★, Go): I proposed health checks, caching and other production features. The maintainer reworked them into v0.6.0, credited me in the [release notes](https://github.com/karust/openserp/releases/tag/v0.6.0) and [wrote](https://github.com/karust/openserp/pull/21#issuecomment-4187688394) that the work "absolutely helped shape the release".
+- **[AI code reviewer benchmark](https://github.com/Sai-Prashanth123/ai-review-benchmarks/tree/benchmark)**: compared AI reviewers on the same 10 code changes, with the answer key sealed before any review ran.
+- **[Thought Pilot repos](https://github.com/thoughtpilot99)**: open-source agents and Claude skills for go-to-market teams.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Sai-Prashanth123&theme=github-dark-blue&hide_border=true&date_format=M%20j%5B%2C%20Y%5D">
+  <img src="https://streak-stats.demolab.com?user=Sai-Prashanth123&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="Total GitHub contributions, current streak and longest streak">
+</picture>
+
+## Featured work
+
+| Project | Why it matters | Built with |
+|---|---|---|
+| **[GTM X-Ray](https://github.com/thoughtpilot99/gtm-xray)** | Works out how any company sells, using only public data. 12 agents, and every claim links to its source | Python, Claude Code |
+| **[GTM Brain](https://github.com/thoughtpilot99/gtm-knowledge-brain)** | Picks who is worth contacting today and why, then drafts and fact-checks the message | TypeScript, MCP, Claude |
+| **[Anvaya](https://anvayafrontend-weld.vercel.app)** | Lets AI agents use Indian business tools through one wallet, with budgets, approvals and signed receipts | Rust, Postgres, TigerBeetle |
+| **[Graph RAG](https://github.com/Sai-Prashanth123/graph-rag-hybrid)** | Answers multi-step questions that single-method search misses | Neo4j, ChromaDB, FastAPI |
+| **[NimbusIQ](https://github.com/Sai-Prashanth123/Final_Year_Project)** | Finds and removes wasted AWS spend, backed by 378 tests. Final-year project | Python, FastAPI, AWS |
+| **[Audience Seeding](https://github.com/Sai-Prashanth123/Audience-Seeding)** | Finds a client's real niche audience on X and forecasts how a post will do | Python, LightGBM |
 
 ## Experience
 
@@ -46,37 +92,12 @@ class SaiPrashanth:
 **Student Coordinator** · *AIML Hackathon 1.0, myOnsiteHealthcare* `Jun 2024`
 > Mentored 100+ participants · Guided ML model deployment & data handling
 
----
-
-## Tech Stack
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-**AI / ML**
-
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![RAG Pipelines](https://img.shields.io/badge/RAG%20Pipelines-00B4D8?style=flat-square) ![LightGBM](https://img.shields.io/badge/LightGBM-2E7D32?style=flat-square) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-
-**Backend & Frontend**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-**Cloud, DevOps & Automation**
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-
-**Databases**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=flat-square&logo=neo4j&logoColor=white) ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square) ![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square)
-
----
-
-## Projects
+## All 70 projects
 
 > Projects without a link are private. Repos under [`thoughtpilot99`](https://github.com/thoughtpilot99) are Thought Pilot team repos.
 
-### 🧠 AI, RAG & LLM Apps
+<details>
+<summary><b>🧠 AI, RAG & LLM Apps</b> · 6 projects</summary>
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -87,7 +108,10 @@ class SaiPrashanth:
 | [Referral Fax Extractor](https://github.com/Sai-Prashanth123/referral-fax-extractor) | Turns messy medical referral faxes (synthetic data) into structured fields, sends unsure ones to a human, and scores prompts and models on precision, recall and cost | Python, Claude |
 | [Growth AI Platform](https://github.com/Sai-Prashanth123/AIML_Sprint_Project) | Generates business growth plans and trains sales-forecasting, churn and customer-value models from uploaded data | FastAPI, scikit-learn, Azure OpenAI, React |
 
-### 🤖 AI Agents & Automation
+</details>
+
+<details>
+<summary><b>🤖 AI Agents & Automation</b> · 7 projects</summary>
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -99,7 +123,10 @@ class SaiPrashanth:
 | [WhatsApp Plant-Care Assistant (demo)](https://sai-prashanth123.github.io/sai-plant-assistant-demo/) | Clickable prototype of an after-delivery WhatsApp assistant with a team dashboard | HTML, JS, GitHub Pages |
 | AI Video Studio | Takes a topic to a finished video: script, voice, animation, edit, sound and quality checks, in 16:9 and 9:16 | Claude Code, Remotion, HyperFrames, Manim, Motion Canvas |
 
-### ✍️ Content Agents (X & LinkedIn)
+</details>
+
+<details>
+<summary><b>✍️ Content Agents (X & LinkedIn)</b> · 6 projects</summary>
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -110,7 +137,10 @@ class SaiPrashanth:
 | X Algorithm Audit | Explains an account's reach from X's open-source ranking code, its own history and peers, with every finding cited | Python, data analysis |
 | LinkedIn-to-Article Skill | Turns a LinkedIn post and its infographic into a long-form article in the author's voice, with fact checks and critic agents | Claude skills, Python |
 
-### 📈 GTM & Outbound Agents
+</details>
+
+<details>
+<summary><b>📈 GTM & Outbound Agents</b> · 20 projects</summary>
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -135,7 +165,10 @@ class SaiPrashanth:
 | [GTM by Agents](https://gtmbyagents.com) | Guide to running a go-to-market motion with AI agents | Python static site, Vercel |
 | [GTM Leaderboard](https://gtm-leaderboard.vercel.app) | Ranks people and companies who post about go-to-market on X, from regularly collected data | Next.js, TypeScript, Python, GitHub Actions |
 
-### 🚀 More Thought Pilot Repos
+</details>
+
+<details>
+<summary><b>🚀 More Thought Pilot Repos</b> · 12 projects</summary>
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -152,7 +185,10 @@ class SaiPrashanth:
 | [GTM Brain Skeleton](https://github.com/thoughtpilot99/gtm-brain-pr) | Open-source starter for an AI GTM brain (by nifinet) | Python, Claude |
 | [Article Assets](https://github.com/thoughtpilot99/article-assets) | Images and diagrams used in published articles | Design assets |
 
-### 🧩 Full-Stack & SaaS
+</details>
+
+<details>
+<summary><b>🧩 Full-Stack & SaaS</b> · 13 projects</summary>
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -170,7 +206,10 @@ class SaiPrashanth:
 | [GoalFlow](https://github.com/Sai-Prashanth123/atomberg-goalflow) | Goal-setting and review portal with roles, approvals, audit trail and Microsoft SSO (AtomQuest Hackathon) | Full-stack, Microsoft SSO |
 | [GenFlow](https://github.com/Sai-Prashanth123/GenFlow) | AI-powered personalised learning platform, built in 24h at a hackathon | React, TypeScript, Python |
 
-### ☁️ Cloud, DevOps & FinOps
+</details>
+
+<details>
+<summary><b>☁️ Cloud, DevOps & FinOps</b> · 3 projects</summary>
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -178,7 +217,10 @@ class SaiPrashanth:
 | [FinSight AI](https://github.com/Sai-Prashanth123/PU-Code-Hackathon-3.0-FinSight-AI) | Cloud cost optimisation with a simulation engine (PU Code Hackathon 3.0) | Python, boto3, React |
 | [DevOps Demo](https://github.com/Sai-Prashanth123/devops-demo) | FastAPI service deployed on AWS App Runner | FastAPI, Gunicorn, AWS |
 
-### 🔬 ML & Research
+</details>
+
+<details>
+<summary><b>🔬 ML & Research</b> · 3 projects</summary>
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -186,26 +228,31 @@ class SaiPrashanth:
 | [AI Code Reviewer Benchmark](https://github.com/Sai-Prashanth123/ai-review-benchmarks/tree/benchmark) | Compares AI pull-request reviewers on the same changes, with a sealed protocol, an answer key fixed in advance and blind grading | Python, AWS, GitHub Actions |
 | [Indian Sign Language Translation](https://github.com/Sai-Prashanth123/Hackathon-5.0) | Speech to Indian Sign Language for the deaf community ([research](https://github.com/Sai-Prashanth123/ISL_Research)) | Python, speech recognition |
 
----
+</details>
 
-## GitHub Stats
+## Tech stack
 
-<div align="center">
+**Languages**
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Sai-Prashanth123&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sai-Prashanth123&layout=compact&theme=github_dark&hide_border=true&langs_count=6" />
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 
-</div>
+**AI / ML**
 
-<div align="center">
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![RAG Pipelines](https://img.shields.io/badge/RAG%20Pipelines-00B4D8?style=flat-square) ![MCP](https://img.shields.io/badge/MCP-555555?style=flat-square&logo=modelcontextprotocol&logoColor=white) ![LightGBM](https://img.shields.io/badge/LightGBM-2E7D32?style=flat-square) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Sai-Prashanth123&theme=github-dark-blue&hide_border=true&date_format=M%20j%5B%2C%20Y%5D)
+**Backend & Frontend**
 
-</div>
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
----
+**Cloud, DevOps & Automation**
 
-## Certifications & Achievements
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+
+**Databases**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=flat-square&logo=neo4j&logoColor=white) ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square) ![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square)
+
+## Certifications and awards
 
 🏆 &nbsp;**Winner** — AI Innovation Track, *Vadodara Startup Festival 2024*  
 ☁️ &nbsp;**Building Scalable AI Solutions on Azure** — *Microsoft*  
@@ -216,10 +263,4 @@ class SaiPrashanth:
 
 ---
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:21262d,50:161b22,100:0d1117&height=100&section=footer" />
-
 *"Build things that scale. Write code that lasts."*
-
-</div>
