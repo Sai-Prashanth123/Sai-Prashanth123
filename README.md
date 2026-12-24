@@ -141,6 +141,7 @@ class SaiPrashanth:
 |---|---|---|
 | [Anvaya](https://anvayafrontend-weld.vercel.app) (demo) | One MCP server and REST API for AI agents to use Indian business tools, with a single ₹ wallet, budgets, approvals and signed receipts | Rust, Postgres, TigerBeetle, React |
 | Qwick Ads | Runs video ads on tablets inside cabs: offline playback app plus an admin panel for campaigns, tablets, QR scans and client reports | React Native, React, TypeScript, PHP, MySQL |
+| PayFlow AI | Shows Indian businesses which GST invoices their buyers rejected or parked, why, how much cash is blocked and who needs to fix it | Next.js, TypeScript, Postgres, Drizzle |
 | [NexaCRM](https://github.com/Sai-Prashanth123/NexaCRM) · [live](https://mean-project-pi.vercel.app) | ERP / CRM for quotes, invoices, payments and customers (built on the open-source IDURAR base, extended) | React, Node.js, MongoDB, Ant Design |
 | [Unisys Infotech Portal](https://github.com/Sai-Prashanth123/UNISYS-INFOTECH) | Workforce-management platform for a client | React, Express, MongoDB, Supabase |
 | [Jobly Solutions](https://github.com/Sai-Prashanth123/jobly-clone-project) | Website for a staffing, consulting and training company | React, TypeScript, Tailwind, shadcn/ui |
