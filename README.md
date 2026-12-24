@@ -74,6 +74,8 @@ class SaiPrashanth:
 
 ## Projects
 
+> Projects without a link are private. Repos under `thoughtpilot99` were built at Thought Pilot.
+
 ### 🧠 AI, RAG & LLM Apps
 
 | Project | What it does | Stack |
@@ -82,6 +84,8 @@ class SaiPrashanth:
 | [AI Legal Intelligence Engine](https://github.com/Sai-Prashanth123/AI-Legal-Intelligence-Engine) | Legal document RAG with vector search and a knowledge graph | Streamlit, Groq, Qdrant, Neo4j, PostgreSQL |
 | [Resume Parser Service](https://github.com/Sai-Prashanth123/-resume-parser-service) | Parses PDF / DOCX / scanned resumes into structured data | FastAPI, PyMuPDF, Tesseract OCR, spaCy |
 | [Resume Rank](https://github.com/Sai-Prashanth123/resume-rank-reimagined) | Analyses job descriptions and ranks resumes against them | GPT-4o, React |
+| [Referral Fax Extractor](https://github.com/Sai-Prashanth123/referral-fax-extractor) | Turns messy medical referral faxes (synthetic data) into structured fields, sends unsure ones to a human, and scores prompts and models on precision, recall and cost | Python, Claude |
+| [Growth AI Platform](https://github.com/Sai-Prashanth123/AIML_Sprint_Project) | Generates business growth plans and trains sales-forecasting, churn and customer-value models from uploaded data | FastAPI, scikit-learn, Azure OpenAI, React |
 
 ### 🤖 AI Agents & Automation
 
@@ -90,9 +94,10 @@ class SaiPrashanth:
 | [Agency Bot for X](https://github.com/Sai-Prashanth123/Perpetual-X-bot) | Slack-based AI agency: per-client agents draft posts and replies, with Approve / Edit / Reject cards that learn from feedback | Claude, Hermes Agent, Slack |
 | [Audience Seeding](https://github.com/Sai-Prashanth123/Audience-Seeding) | Finds a client's real niche audience on X; segmentation at 91.6% in-niche accuracy, LightGBM post-performance model | Python, LightGBM |
 | [X Account Intelligence](https://github.com/Sai-Prashanth123/task-thoughtpilot) | On-demand deep scans plus a daily n8n monitor that flags viral posts and trending formats | n8n, Claude Code, GitHub Pages |
-| [AdClone Studio](https://github.com/Sai-Prashanth123/Ads_Clone-building) | Deconstructs why a post worked and rebuilds it as fresh, originality-checked angles | LLMs, Python |
-| [Voice to LinkedIn](https://github.com/Sai-Prashanth123/voice-to-LinkedIn-) | Turns spoken work stories into LinkedIn drafts with quality gates and human approval | Claude |
+| [AdClone Studio](https://github.com/Sai-Prashanth123/Ads_Clone-building) | Deconstructs why a post worked and rebuilds it as fresh, originality-checked angles | Next.js, TypeScript, LLMs |
+| [Voice to LinkedIn](https://github.com/Sai-Prashanth123/voice-to-LinkedIn-) | Turns spoken work stories into LinkedIn drafts with quality gates and human approval | TypeScript, Supabase, MCP, Claude |
 | [WhatsApp Plant-Care Assistant (demo)](https://sai-prashanth123.github.io/sai-plant-assistant-demo/) | Clickable prototype of an after-delivery WhatsApp assistant with a team dashboard | HTML, JS, GitHub Pages |
+| AI Video Studio | Takes a topic to a finished video: script, voice, animation, edit, sound and quality checks, in 16:9 and 9:16 | Claude Code, Remotion, HyperFrames, Manim, Motion Canvas |
 
 ### ✍️ Content Agents (X & LinkedIn)
 
@@ -103,24 +108,46 @@ class SaiPrashanth:
 | Strategy Watcher | Every morning finds posts that beat each tracked account's normal (50+ accounts) and turns them into reusable content formulas in Slack | Python, Claude, GitHub Actions |
 | X / LinkedIn Data Platform | Scraping and daily-reporting platform with a job queue, a React console and ~1,400 tests | FastAPI, Postgres, Redis/arq, React |
 | X Algorithm Audit | Explains an account's reach from X's open-source ranking code, its own history and peers, with every finding cited | Python, data analysis |
+| LinkedIn-to-Article Skill | Turns a LinkedIn post and its infographic into a long-form article in the author's voice, with fact checks and critic agents | Claude skills, Python |
 
 ### 📈 GTM & Outbound Agents
 
 | Project | What it does | Stack |
 |---|---|---|
-| GTM Brain | A founder's daily outbound agent: finds accounts with buying signals, decides who is worth a message and why now, finds a verified contact, drafts and fact-checks openers, handles follow-ups and replies | TypeScript, Claude, MCP |
+| [GTM Brain](https://github.com/thoughtpilot99/gtm-knowledge-brain) | A founder's daily outbound agent: finds accounts with buying signals, decides who is worth a message and why now, finds a verified contact, drafts and fact-checks openers, handles follow-ups and replies | TypeScript, Claude, MCP |
+| [GTM Brain for Agencies](https://github.com/thoughtpilot99/gtm-brain-agency) | One brain per client: ICP from won and lost deals, explainable account scoring, verified emails and sourced first lines | TypeScript, MCP, Next.js |
+| [GTM X-Ray](https://github.com/thoughtpilot99/gtm-xray) | Reverse-engineers a company's go-to-market from public data with 12 agents and 8 collectors, every claim linked to its source | Python, Claude Code |
+| [Grok GTM Team](https://github.com/thoughtpilot99/grok-gtm-team) | 8 Grok bots that find signals, contacts and drafts, then ask for one approval a day | JavaScript, Grok |
+| [ReachGuard](https://github.com/thoughtpilot99/muse-x-heyreach) | LinkedIn outreach agent for agencies: writes each message, limits daily sends per account and answers replies | Next.js, Muse Wonder, HeyReach |
+| [SignalPilot](https://github.com/thoughtpilot99/muse-x-yourmax-x-overloop) | Email agent that checks buying signals, researches the company and drafts evidence-backed emails for review | Next.js, Muse Wonder, Overloop |
+| [ICP Detective](https://github.com/thoughtpilot99/muse-x-coldiq) | Finds the traits that separate best customers from lost ones, with every number computed in code | Next.js, Muse Wonder, ColdIQ |
+| [Churn Radar](https://github.com/thoughtpilot99/muse-x-frontal) | Flags agency clients likely to churn from Slack, call transcripts and campaign results, with exact quotes and a save plan | Next.js, Muse Wonder |
 | GTM Autopilot | Turns buying signals (Max) into per-lead email + LinkedIn sequences in Overloop, with a copy linter and send-locked-by-default safety | TypeScript, MCP, Vitest |
 | SignalLoop | Merges signals and 450M+ contacts, scores leads 0–100 with a why-now brief, and routes drafts to a human approval inbox | Next.js, MCP |
 | ReachPilot | AI SDR for HeyReach LinkedIn agencies: answers replies, books meetings, briefs reps before calls | OpenAI agents, HeyReach |
+| Signal Engine | Watches job boards, sites and news for a list of companies and names the buying signal with quoted evidence | Python, Claude Haiku |
+| Warmloop | Watches each warm lead's company daily and turns real changes into the first line of outreach | Python, Claude Haiku, Overloop |
+| Hand-Raiser Radar | Finds people on X asking for recommendations, ranks them against an ICP and drafts the reply | Next.js, Grok |
+| [Account Campaign Builder](https://account-campaign-builder.vercel.app) | Claude skill that turns a target account list into tiers, ad copy, landing pages and a budget plan | Claude skills, Python |
+| [Meta Ads Operating System](https://github.com/thoughtpilot99/meta-ads-operating-system) | Plans, audits and reports on Meta campaigns using CRM-qualified leads ([daily operator](https://github.com/thoughtpilot99/meta-ads-daily-operator)) | Claude Code, JavaScript, MCP |
+| [Steal This ChatGPT GTM](https://github.com/thoughtpilot99/steal-this-chatgpt-gtm) | Turns a screenshot of any GTM play into a plan for your company ([12 GTM jobs](https://github.com/thoughtpilot99/gtm-autopilot) · [Post to Pipeline](https://github.com/thoughtpilot99/post-to-pipeline)) | ChatGPT Projects, Python |
+| [Steal This GTM](https://stealthisgtm.com) | Searchable site of 191 GTM plays with their prompts | Python static site, Vercel |
+| [GTM by Agents](https://gtmbyagents.com) | Guide to running a go-to-market motion with AI agents | Python static site, Vercel |
+| [GTM Leaderboard](https://gtm-leaderboard.vercel.app) | Ranks people and companies who post about go-to-market on X, from regularly collected data | Next.js, TypeScript, Python, GitHub Actions |
 
 ### 🧩 Full-Stack & SaaS
 
 | Project | What it does | Stack |
 |---|---|---|
-| [NexaCRM](https://github.com/Sai-Prashanth123/NexaCRM) | ERP / CRM for quotes, invoices, payments and customers (built on the open-source IDURAR base, extended) | React, Node.js, MongoDB, Ant Design |
+| [Anvaya](https://anvayafrontend-weld.vercel.app) (demo) | One MCP server and REST API for AI agents to use Indian business tools, with a single ₹ wallet, budgets, approvals and signed receipts | Rust, Postgres, TigerBeetle, React |
+| Qwick Ads | Runs video ads on tablets inside cabs: offline playback app plus an admin panel for campaigns, tablets, QR scans and client reports | React Native, React, TypeScript, PHP, MySQL |
+| [NexaCRM](https://github.com/Sai-Prashanth123/NexaCRM) · [live](https://mean-project-pi.vercel.app) | ERP / CRM for quotes, invoices, payments and customers (built on the open-source IDURAR base, extended) | React, Node.js, MongoDB, Ant Design |
 | [Unisys Infotech Portal](https://github.com/Sai-Prashanth123/UNISYS-INFOTECH) | Workforce-management platform for a client | React, Express, MongoDB, Supabase |
 | [Jobly Solutions](https://github.com/Sai-Prashanth123/jobly-clone-project) | Website for a staffing, consulting and training company | React, TypeScript, Tailwind, shadcn/ui |
 | [Founder Key Backend](https://github.com/Sai-Prashanth123/founder-key-backend) | Production Node.js backend with tests and containerised deploys | TypeScript, Prisma, Jest, Docker, PM2 |
+| [Founder Key](https://github.com/Sai-Prashanth123/golden-tap-connect) | Event networking platform with attendee, organizer and admin apps: check-in, connections, leads and analytics | React, TypeScript, Supabase |
+| [A/B Test Dashboard](https://github.com/Sai-Prashanth123/ab-test-dashboard) · [live](https://ab-test-results-dashboard.vercel.app) | Compares every page variant with lift, significance and input-file validation (demo data) | React, TypeScript, Vite |
+| [Thought Pilot Site](https://github.com/Sai-Prashanth123/thoughtpilot-frontend) · [live](https://thoughtpilot-frontend.vercel.app) | Marketing site for Thought Pilot ([Content Agent page](https://github.com/Sai-Prashanth123/content-agent-frontend)) | React, TypeScript, Vite |
 | [3PL Warehouse Management](https://github.com/Sai-Prashanth123/MAX2PAY-backend) | Warehouse management system API for a 3PL ([frontend](https://github.com/Sai-Prashanth123/MAX2PAY)) | Node.js, Express, MongoDB, React |
 | [GoalFlow](https://github.com/Sai-Prashanth123/atomberg-goalflow) | Goal-setting and review portal with roles, approvals, audit trail and Microsoft SSO (AtomQuest Hackathon) | Full-stack, Microsoft SSO |
 | [GenFlow](https://github.com/Sai-Prashanth123/GenFlow) | AI-powered personalised learning platform, built in 24h at a hackathon | React, TypeScript, Python |
@@ -129,7 +156,7 @@ class SaiPrashanth:
 
 | Project | What it does | Stack |
 |---|---|---|
-| [NimbusIQ — Agentic FinOps Autopilot](https://github.com/Sai-Prashanth123/Final_Year_Project) · [live](https://d1wrqcr883c6ag.cloudfront.net) | Agent that finds and removes wasted AWS spend, designed to be trustworthy enough to act | AWS, Python, CloudFront |
+| [NimbusIQ — Agentic FinOps Autopilot](https://github.com/Sai-Prashanth123/Final_Year_Project) | Agent that finds and removes wasted AWS spend, designed to be trustworthy enough to act | AWS, Python, CloudFront |
 | [FinSight AI](https://github.com/Sai-Prashanth123/PU-Code-Hackathon-3.0-FinSight-AI) | Cloud cost optimisation with a simulation engine (PU Code Hackathon 3.0) | Python, boto3, React |
 | [DevOps Demo](https://github.com/Sai-Prashanth123/devops-demo) | FastAPI service deployed on AWS App Runner | FastAPI, Gunicorn, AWS |
 
@@ -138,6 +165,7 @@ class SaiPrashanth:
 | Project | What it does | Stack |
 |---|---|---|
 | [Pedestrian Crossing Challenge](https://github.com/Sai-Prashanth123/crossing-challenge-submission) | Crossing-intent and trajectory models; composite score 0.7156 vs 0.83 baseline (lower is better) | LightGBM, GRU |
+| [AI Code Reviewer Benchmark](https://github.com/Sai-Prashanth123/ai-review-benchmarks/tree/benchmark) | Compares AI pull-request reviewers on the same changes, with a sealed protocol, an answer key fixed in advance and blind grading | Python, AWS, GitHub Actions |
 | [Indian Sign Language Translation](https://github.com/Sai-Prashanth123/Hackathon-5.0) | Speech to Indian Sign Language for the deaf community ([research](https://github.com/Sai-Prashanth123/ISL_Research)) | Python, speech recognition |
 
 ---
