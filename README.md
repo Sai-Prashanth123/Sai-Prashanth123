@@ -7,7 +7,7 @@
 
 I'm an AI engineer at **Thought Pilot** in Hyderabad, India. I build agents that do real work for B2B teams: finding buyers, drafting content and checking their own facts, with a person approving what goes out. I'm also finishing a B.Tech in AI/ML at Parul University (2023–2027, CGPA 8.25).
 
-**Open to** full-time SDE roles, AI and backend freelance work, and open source.
+**Open to freelance work:** AI agents, RAG systems, automations and backends. [Email me](mailto:saip00519@gmail.com) with what you want built. I'm also open to full-time SDE roles and open source.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://linkedin.com/in/sai-prashanth123) [![Email](https://img.shields.io/badge/Email_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saip00519@gmail.com)
 
