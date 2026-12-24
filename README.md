@@ -74,7 +74,7 @@ class SaiPrashanth:
 
 ## Projects
 
-> Projects without a link are private. Repos under `thoughtpilot99` were built at Thought Pilot.
+> Projects without a link are private. Repos under [`thoughtpilot99`](https://github.com/thoughtpilot99) are Thought Pilot team repos.
 
 ### 🧠 AI, RAG & LLM Apps
 
@@ -134,6 +134,23 @@ class SaiPrashanth:
 | [Steal This GTM](https://stealthisgtm.com) | Searchable site of 191 GTM plays with their prompts | Python static site, Vercel |
 | [GTM by Agents](https://gtmbyagents.com) | Guide to running a go-to-market motion with AI agents | Python static site, Vercel |
 | [GTM Leaderboard](https://gtm-leaderboard.vercel.app) | Ranks people and companies who post about go-to-market on X, from regularly collected data | Next.js, TypeScript, Python, GitHub Actions |
+
+### 🚀 More Thought Pilot Repos
+
+| Project | What it does | Stack |
+|---|---|---|
+| [Demand Gen Agent](https://github.com/thoughtpilot99/demand-gen-agent) | Manages ad spend across LinkedIn, Meta, Google, Reddit and X from Slack, with alerts and a live dashboard | Claude, TypeScript, MetadataONE MCP, Docker |
+| [Metadata Skills](https://github.com/thoughtpilot99/metadata-skills) | 75 Claude skills for auditing, building and optimising paid ad campaigns, with a preview and approval before any change | Claude skills, Metadata MCP |
+| [Paid Media Run](https://github.com/thoughtpilot99/paid-media-run-skill) | Type a change to any of six ad channels, see a proposal with live numbers, approve it and it runs | Claude Code skill, MetadataONE MCP |
+| [MetadataONE Dashboard](https://github.com/thoughtpilot99/metadataone-dashboard) | Cross-channel paid-ads dashboard with a live agent feed ([carousel page](https://github.com/thoughtpilot99/metadata-carousel-gil)) | HTML, MetadataONE MCP |
+| [GTM Team](https://github.com/thoughtpilot99/gtm-team) | One-person GTM team: five agents, one shared memory and a morning standup | Python, Claude Code |
+| [Sable](https://github.com/thoughtpilot99/sable) | Outbound desk inside your editor: builds the list, scores people, picks the channel and writes the outreach | Next.js, TypeScript, Grok, ColdIQ |
+| [Grok GTM](https://github.com/thoughtpilot99/grok-gtm) | Ranks buying-signal leads into tiers and runs matching email and LinkedIn sequences | TypeScript, Grok, Overloop |
+| [Signal Outbound Bot](https://github.com/thoughtpilot99/signal-outbound-grok-bot) | Returns a ranked list of live buyer signals and drafts outreach for the top two | Grok Bot, MCP |
+| [GTM Bot](https://github.com/thoughtpilot99/gtm-bot) | Scores HeyReach leads and first messages, then writes the best matches back as draft campaigns ([original by matthew004-web](https://github.com/thoughtpilot99/heyreach-jev-bot)) | Python, HeyReach |
+| [LinkedIn Video Downloader](https://github.com/thoughtpilot99/linkedin-video-downloader) | Catalogs and downloads the videos from a public LinkedIn profile | Python, Apify, yt-dlp |
+| [GTM Brain Skeleton](https://github.com/thoughtpilot99/gtm-brain-pr) | Open-source starter for an AI GTM brain (by nifinet) | Python, Claude |
+| [Article Assets](https://github.com/thoughtpilot99/article-assets) | Images and diagrams used in published articles | Design assets |
 
 ### 🧩 Full-Stack & SaaS
 
